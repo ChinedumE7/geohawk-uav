@@ -1,0 +1,65 @@
+Mach number and Reynold's number will be calculated based off cruise conditions (altitude
+and velocity) and wings' average chord length
+Speed of sound: 339.99 m/s
+Mach number: 0.0529
+Reynolds number: 4.287e+05
+The 2D Lift Stall Angle; 12.500 degrees
+Maximum C_l: 1.462 at alpha = 12.50 deg
+Linear lift-curve slope: 0.1045 per degree
+Zero-lift angle: -4.41 deg
+linearized 2d lift equation = y = 0.104 x + 0.461
+3D lift-curve slope: 0.0851 per degree
+The 3D Maximum Coefficient of Lift is: 1.19
+The stall angle according to the 3D lift curve: 9.58 deg
+Induced Drag Factor K: 0.03811
+Is the flow turbulent? (y/n, default is y): y
+Skin Friction Coefficient for the 3D wing: 0.00526
+Form factor: 0.9747
+Fuselage parasite drag coefficient: 0.00478
+Tail parasite drag coefficient: 0.00495
+Total parasite drag coefficient: 0.02294
+Induced drag coefficient: 0.02325
+Total drag coefficient: 0.04619
+The stall velocity is: 12.607 m/s
+The optimal velocity for achieving max endurance was less than the stall velocity.
+Therefore, endurance at proposed cruise velocity (18 m/s) was calculated. Endurance at
+cruise velocity is: 17095.556 s
+The optimal velocity to achieve maximum range is: 15.615 m/s
+The maximum range at cruise conditions is: 320238.047 m
+Thrust required in steady level flight: 9.760 N
+Power required in steady level flight: 152.407 W
+The powertrain efficiency of the propulsion system: 0.603
+The service ceiling of the GeoHawk is: 10.624 km
+The absolute ceiling of the GeoHawk is: 11.637 km
+Stall Velocity is greater than Velocity for Max Rate of Climb. Must fly faster than Stall
+Velocity
+The service ceiling of the GeoHawk is: 10.624 km
+The absolute ceiling of the GeoHawk is: 11.637 km
+The V* velocity is: 24.4863 m/s
+The V_D velocity is: 44 m/s
+n_aero at intended cruise velocity is: 1.53409
+Radius for pull up at n_aero: 46.5371 m
+Radius for pull up at n_struc(+): 8.87682 m
+Turn radius for level turn at n_aero: 21.3647 m
+Turn radius for level turn at n_struc(+): 6.77978 m
+The ground roll distance for takeoff is: 31.666 m
+Takeoff transition distance is: 15.140 m
+Air distance is: 42.445 m
+Total takeoff distance is: 89.251 m
+Total takeoff distance in ft is: 292.831 ft
+The landing approach distance is: 42.445 m
+The landing flare distance is: 15.140 m
+The landing ground roll distance is: 22.177 m
+The total landing distance is: 79.761 m
+The total landing distance in ft is: 261.697 ft
+
+                                                                                            28
+Final Project Report                                                                              Group 9
+The maximum range of the GeoHawk after factoring in energy losses due to takeoff and
+landing is: 319552.504 m
+The max endurance of the GeoHawk after factoring in energy losses due to takeoff and
+landing is: 20462.835 s
+The lift generated during cruise is: 165.063
+The drag generated during cruise is: 9.760
+The service ceiling of the GeoHawk is: 10.668 km
+The absolute ceiling of the GeoHawk is: 11.895 km

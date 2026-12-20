@@ -1,6 +1,7 @@
 # GeoHawk: Conceptual Design of a Fixed-Wing Urban Mapping UAV
 
-![GeoHawk render](images/renders/geohawk_iso_front_ground.jpg)
+<img width="1800" height="1440" alt="geohawk_iso_front_ground" src="https://github.com/user-attachments/assets/350d907a-bd7f-41b2-bba1-84794b319446" />
+
 
 GeoHawk is a low-cost, bulk-producible, electric fixed-wing UAV concept for aerial urban mapping, designed by **Group 9 (ASCENDE)** for AERE 2610 / ENGL 3140 at Iowa State University. The mission is to map **400 square miles in one workday** with a small fleet, replacing a mix of crewed Cessna flights and ground vehicles with a LiDAR-equipped UAV that flies below 400 ft.
 
@@ -168,4 +169,3 @@ Close the takeoff and landing gap (thrust, wing loading or gear), verify lift an
 ## Credits
 Developed by Group 9 (ASCENDE) for AERE 2610 / ENGL 3140, Iowa State University College of Engineering. Key references: FAA 14 CFR Part 107; Delair DT26 datasheets; RIEGL miniVUX-3UAV datasheet; T-Motor fixed-wing UAV propulsion data; Majka, "Flight Loads of Mini UAV" (2013). The full list is in the final report.
 
-*No license has been chosen for this repository. Add one (for example MIT for the code) before publishing if you want others to reuse it.*
